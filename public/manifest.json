@@ -1,0 +1,21 @@
+{
+  "name": "Phronesis Framework",
+  "short_name": "Phronesis",
+  "description": "AI Agent Framework for Python",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FF7037",
+  "theme_color": "#FF7037",
+  "icons": [
+    {
+      "src": "/assets/social/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/social/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

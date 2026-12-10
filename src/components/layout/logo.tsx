@@ -57,16 +57,14 @@ export const Logo = React.forwardRef<HTMLElement, LogoProps>(function Logo(
 function PhiMark({ className }: { className?: string }) {
   return (
     <svg
-      viewBox="0 0 32 32"
+      viewBox="0 0 200 200"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
       className={className}
     >
-      <circle cx="16" cy="16" r="14" stroke="currentColor" strokeWidth="1.25" opacity="0.55" />
-      <path d="M16 6.5V25.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-      <ellipse cx="16" cy="16" rx="6.25" ry="4.5" stroke="currentColor" strokeWidth="1.6" />
-      <circle cx="16" cy="16" r="1.1" fill="var(--accent)" />
+      <circle cx="100" cy="100" r="60" stroke="currentColor" strokeWidth="10" />
+      <path d="M100 20V180" stroke="currentColor" strokeWidth="10" />
     </svg>
   );
 }

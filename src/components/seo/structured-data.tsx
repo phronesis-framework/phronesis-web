@@ -37,7 +37,7 @@ export async function StructuredData() {
     "@type": "Organization",
     name: "Phronesis",
     url: siteUrl,
-    logo: `${siteUrl}/icon`,
+    logo: `${siteUrl}/assets/avatar/profile.png`,
     sameAs: [GITHUB_FRAMEWORK_REPO],
   };
 

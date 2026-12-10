@@ -1,61 +1,41 @@
-<div align="center">
-  <img src="lockup/lockup-horizontal-dark.png" alt="phronesis — Brand assets" width="100%" />
-</div>
+# Phronesis brand assets
 
-<div align="center">
+The original Phi symbol is preserved: a circle of radius 60, crossed by a vertical line from 20 to 180, both with stroke width 10 in a 200-unit canvas. The original lowercase `phronesis` wordmark and `FRAMEWORK` subtitle are retained.
 
-# phronesis — Brand assets
+## Palette
 
-</div>
+Software orange `#FF7037`; gradient `#FFC17E` → `#FF7037` → `#EF5429`; dark ink `#111820`; white `#FFFFFF`.
 
-<div align="center">
-  Practical wisdom for AI agent systems.
-</div>
+## Variants
 
-<div align="center">
-  <a href="../../src/">source</a>
-</div>
+| Asset | Use |
+| --- | --- |
+| `phronesis-banner.svg` | Approved 1600 × 400 README banner with original symbol |
+| `lockup/lockup-horizontal.svg` | Original logo on the orange gradient |
+| `lockup/lockup-vertical.svg` | Stacked logo on orange |
+| `*-transparent.svg` | Dark artwork, transparent background |
+| `*-dark.svg` | White artwork on dark ink |
+| `*-light.svg` | White artwork, transparent background |
+| `*-monochrome.svg` | Black artwork, transparent background |
+| `symbol/symbol.svg` | Original symbol in dark ink |
+| `symbol/symbol-color.svg` | Orange symbol for neutral backgrounds |
+| `avatar/profile.svg` | Original symbol on orange |
+| `favicon/` | Orange favicon, ICO, and monochrome Safari mask |
+| `social/` | Open Graph 1200 × 630, Apple 180, Android 192/512 |
+| `phronesis-master.svg` | Overview of logo and symbol sizes |
 
-<br />
+SVG sources are in `public/assets`, PNG exports in `public_png/assets`. PNG sizes: horizontal 2000 × 480; vertical 1200 × 1200; symbol/avatar 1024 × 1024; wordmark 1600 × 400; favicon 256 × 256; master 2000 × 2000. All listed SVG assets have PNG exports. Transparent variants preserve alpha.
 
-<div align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=python,typescript,react,nextjs,git&titles=true" alt="Technology stack" />
-  </a>
-</div>
+## Regeneration and validation
 
----
+From the assets repository, with Python and `rsvg-convert` on PATH:
 
-<div align="center">
+```sh
+python scripts/build-phronesis.py
+python scripts/build-phronesis.py --sync
+python scripts/build-phronesis.py --check --sync
+```
 
-## 🎯 Purpose
+`--sync` updates the sibling `branding`, `phronesis-framework`, `phronesis-web`, and organization profile assets. It only targets Phronesis. The original artwork and approved banner are kept in `sources/`. The older multi-brand `normalize-assets.py` is retained unchanged; it does not generate this orange package and should not be used to rebuild Phronesis.
 
-</div>
-
-Shared variant convention across the four organizations.
-
-<div align="center">
-
-## 🎨 Variants
-
-</div>
-
-| Variant | Background | Artwork |
-|---|---|---|
-| Horizontal / vertical | Transparent | Brand-colored symbol, dark text |
-| Dark lockup / wordmark | `#2D2D2D` | Solid white |
-| Monochrome | Transparent | Solid black |
-| Symbol / symbol-light / symbol-color | Transparent | Black / white / brand colors |
-| Wordmark / wordmark-light | Transparent | Dark text |
-| Favicon / avatar | `#2D2D2D` | Solid white symbol |
-| Safari pinned tab | Transparent | Solid black symbol |
-
-<div align="center">
-
-## 🛠️ Regeneration
-
-</div>
-
-PNG sizes: horizontal 2000×480, vertical 1200×1200, symbols 1024×1024, wordmarks 1600×400, favicons 256×256. Typography uses Arial with Helvetica and sans-serif fallbacks; no remote font imports.
-
-Regeneration: `python C:/develop/phronesis-framework/assets/scripts/normalize-assets.py`. Requires `rsvg-convert`. Validation: append `--check`.
+The web's static metadata images use the exported favicon and Open Graph artwork. No remote font downloads are required.
